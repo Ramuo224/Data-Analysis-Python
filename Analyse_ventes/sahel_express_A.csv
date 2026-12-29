@@ -1,0 +1,121 @@
+commande_id,zone_livraison,type_livraison,mode_paiement,distance_km,montant_commande,frais_livraison,delai_minutes,statut
+SE2026001,Pikine,Standard,Wave,3.7,21000,1100,38,En cours
+SE2026002,Parcelles Assainies,Standard,Orange Money,8.3,17500,1700,52,Livrée
+SE2026003,Dakar Centre,Standard,Orange Money,3.7,21000,1100,37,Livrée
+SE2026004,Dakar Centre,Express,Wave,5.8,6000,2300,28,Livrée
+SE2026005,Rufisque,Express,Orange Money,10.7,25500,2800,45,Livrée
+SE2026006,Pikine,Standard,Wave,3.2,47500,1100,38,Livrée
+SE2026007,Pikine,Standard,Wave,15.4,20500,2500,69,Livrée
+SE2026008,Parcelles Assainies,Express,wave,5.3,27000,2200,31,Livrée
+SE2026009,Dakar Centre,Express,Wave,3.7,19500,2000,38,Livrée
+SE2026010,Dakar Centre,Standard,Orange Money,9.8,31000,1800,42,Livrée
+SE2026011,Dakar Centre,Standard,Wave,13.2,17500,2200,59,Livrée
+SE2026012,Dakar Centre,Standard,Wave,2.4,38000,1000,45,En cours
+SE2026013,pikine,Express,Wave,5.7,17500,2300,35,En cours
+SE2026014,Dakar Centre,Standard,Espèces,5.0,31500,1300,38,Livrée
+SE2026015,Rufisque,Standard,Wave,14.4,31000,2400,61,Livrée
+SE2026016,Rufisque,Standard,Espèces,12.5,14500,2100,51,Livrée
+SE2026017,Pikine,Express,Espèces,6.5,20000,2300,39,Livrée
+SE2026018,Pikine,Express,Wave,2.6,24000,1900,18,Livrée
+SE2026019,Rufisque,Standard,WAVE,3.1,38000,1100,32,Livrée
+SE2026020,Guédiawaye,Standard,Espèces,3.1,5000,1100,37,Livrée
+SE2026021,Rufisque,Express,Orange Money,8.9,43000,2600,47,Livrée
+SE2026022,Dakar Centre,Express,Orange Money,25.0,27000,4500,84,Livrée
+SE2026023,Dakar Centre,Standard,Wave,11.9,42000,2100,63,Livrée
+SE2026024,Parcelles Assainies,Standard,Wave,3.4,5000,1100,28,Livrée
+SE2026025,Parcelles Assainies,Standard,Orange Money,20.5,5000,3100,100,Livrée
+SE2026026,Pikine,Standard,Espèces,25.0,27500,3600,105,livrée
+SE2026027,Rufisque,Standard,Orange Money,3.1,33500,1100,36,En cours
+SE2026028,Rufisque,Express,Orange Money,17.1,12500,3600,63,Livrée
+SE2026029,Parcelles Assainies,Standard,Wave,6.6,30000,1500,33,Livrée
+SE2026030,Pikine,Standard,Orange Money,7.8,16500,1600,42,Livrée
+SE2026031,Pikine,Express,Espèces,18.4,13500,3700,82,Livrée
+SE2026032,Rufisque,Express,wave,18.7,38500,3800,71,Livrée
+SE2026033,Pikine,Express,Espèces,8.0,20000,2500,29,En cours
+SE2026034,Dakar Centre,Standard,Orange Money,3.8,29500,1100,33,Livrée
+SE2026035,Dakar Centre,Standard,Orange Money,5.6,15500,1300,51,Livrée
+SE2026036,Pikine,Standard,Wave,3.0,23000,1000,29,Livrée
+SE2026037,Pikine,Express,Wave,7.9,12500,2500,45,Livrée
+SE2026038,Dakar Centre,Standard,Orange Money,6.7,5000,1500,36,Livrée
+SE2026039,Parcelles Assainies,Standard,Orange Money,1.8,43500,900,30,Livrée
+SE2026040,Pikine,Express,Wave,10.4,28000,2800,46,Livrée
+SE2026041,Parcelles Assainies,Express,Wave,3.0,10500,1900,16,Livrée
+SE2026042,Dakar Centre,Standard,Espèces,5.4,25500,1300,35,Livrée
+SE2026043,RUFISQUE,Express,Orange Money,25.0,34500,4500,77,En cours
+SE2026044,Rufisque,Standard,Wave,13.6,17000,2300,59,Livrée
+SE2026045,Dakar Centre,Express,Orange Money,15.1,37000,3300,66,Livrée
+SE2026046,Dakar Centre,Standard,Wave,7.2,23000,1500,44,Livrée
+SE2026047,Pikine,Standard,Wave,14.8,27500,2400,85,Livrée
+SE2026048,Pikine,Express,Wave,10.2,5000,2800,49,Livrée
+SE2026049,Guédiawaye,Express,Wave,10.5,5500,2800,,Livrée
+SE2026050,Pikine,Standard,Espèces,13.3,11500,2200,58,Livrée
+SE2026051,Parcelles Assainies,Standard,Wave,6.0,47500,1400,43,Livrée
+SE2026052,Dakar Centre,Express,Wave,6.0,48500,2300,44,Livrée
+SE2026053,Pikine,Standard,Wave,10.4,24500,1900,59,Livrée
+SE2026054,Pikine,Standard,Orange Money,9.4,27000,1800,45,Livrée
+SE2026055,Rufisque,Standard,Orange Money,25.0,9500,3600,96,Livrée
+SE2026056,Rufisque,Express,Wave,8.7,25500,2600,37,Livrée
+SE2026057,Pikine,Standard,Espèces,12.2,18500,2100,67,Livrée
+SE2026058,Dakar Centre,Express,Wave,3.2,40500,2000,17,Livrée
+SE2026059,Parcelles Assainies,Standard,Wave,13.9,29500,2300,74,Livrée
+SE2026060,Parcelles Assainies,Standard,WAVE,6.6,28000,1500,55,Livrée
+SE2026061,Parcelles Assainies,Standard,Wave,25.0,30500,3600,92,Livrée
+SE2026062,Dakar Centre,Standard,Espèces,4.7,5000,1200,44,Livrée
+SE2026063,Dakar Centre,Standard,Orange Money,9.0,38500,1700,62,Livrée
+SE2026064,Guédiawaye,Standard,Espèces,5.4,41500,1300,39,Livrée
+SE2026065,Pikine,Standard,Espèces,5.3,31000,1300,41,Livrée
+SE2026066,Guédiawaye,Standard,Espèces,6.7,19000,1500,,Livrée
+SE2026067,Parcelles Assainies,Express,Wave,3.3,33000,2000,33,Livrée
+SE2026068,Pikine,Standard,Wave,8.5,14500,1700,44,Livrée
+SE2026069,Parcelles Assainies,Express,Orange Money,7.2,45500,2400,51,Livrée
+SE2026070,Dakar Centre,Express,Orange Money,1.1,31000,1700,18,Livrée
+SE2026071,Rufisque,Standard,Wave,10.6,34500,1900,58,Livrée
+SE2026072,Dakar Centre,Express,Wave,13.7,18500,3200,62,Livrée
+SE2026073,Dakar Centre,Standard,Orange Money,17.7,21500,2700,65,Livrée
+SE2026074,Parcelles Assainies,Express,Espèces,2.8,35500,1900,16,Livrée
+SE2026075,Rufisque,Standard,Espèces,2.4,11500,1000,39,Livrée
+SE2026076,Pikine,Standard,Wave,4.1,12000,1200,41,Annulée
+SE2026077,Parcelles Assainies,Express,wave,8.4,23000,2600,37,Livrée
+SE2026078,Pikine,Standard,Wave,3.8,10500,1100,45,Livrée
+SE2026079,Parcelles Assainies,Standard,Orange Money,6.7,27500,1500,36,Livrée
+SE2026080,Parcelles Assainies,Express,Wave,10.9,20500,2900,38,Livrée
+SE2026081,Parcelles Assainies,Standard,Orange Money,7.6,14000,1600,54,Annulée
+SE2026082,Pikine,Express,Orange Money,5.0,25000,2200,26,Livrée
+SE2026083,Guédiawaye,Express,Wave,2.7,13500,1900,20,Livrée
+SE2026084,Pikine,Standard,Wave,2.4,21500,1000,24,Livrée
+SE2026085,Pikine,Standard,Espèces,7.5,25000,1600,43,Livrée
+SE2026086,Guédiawaye,Standard,Espèces,13.4,19000,2200,74,En cours
+SE2026087,Pikine,Standard,Wave,9.5,23500,1800,,Livrée
+SE2026088,Pikine,Standard,Wave,4.0,16000,1200,53,Livrée
+SE2026089,pikine,Standard,Espèces,10.5,20000,1900,76,Annulée
+SE2026090,Pikine,Standard,Wave,8.8,6500,1700,48,Livrée
+SE2026091,Pikine,Standard,Orange Money,4.5,33000,1200,32,Livrée
+SE2026092,Pikine,Standard,Orange Money,15.0,16500,2400,58,Livrée
+SE2026093,Dakar Centre,Standard,Wave,4.4,27000,1200,40,Livrée
+SE2026094,Parcelles Assainies,Express,Wave,7.6,8500,2500,41,livrée
+SE2026095,Rufisque,Express,Espèces,3.1,24000,2000,31,Annulée
+SE2026096,Parcelles Assainies,Standard,Orange Money,8.5,27000,1700,54,Livrée
+SE2026097,Parcelles Assainies,Standard,Orange Money,7.6,38000,1600,56,Livrée
+SE2026098,Guédiawaye,Express,Orange Money,21.0,28500,4000,78,Annulée
+SE2026099,Dakar Centre,Standard,Wave,3.4,46500,1100,50,Livrée
+SE2026100,Parcelles Assainies,Express,Wave,11.5,26000,2900,49,Livrée
+SE2026101,Pikine,Express,Orange Money,8.0,26500,2500,59,Livrée
+SE2026102,Pikine,Standard,Orange Money,8.1,34000,1600,47,Livrée
+SE2026103,Pikine,Express,Espèces,17.2,20500,3600,63,Livrée
+SE2026104,Dakar Centre,Standard,Wave,13.4,21000,2200,60,Annulée
+SE2026105,Pikine,Standard,Wave,4.5,32000,1200,43,Livrée
+SE2026106,Pikine,Express,Wave,7.2,56000,2400,44,Livrée
+SE2026107,Dakar Centre,Standard,Orange Money,16.5,34000,2600,77,Livrée
+SE2026108,Guédiawaye,Express,Espèces,3.3,42000,2000,34,Livrée
+SE2026109,Pikine,Express,Wave,11.5,28000,2900,52,Livrée
+SE2026110,Rufisque,Express,Wave,4.3,34000,2100,31,Livrée
+SE2026111,Dakar Centre,Express,Wave,17.2,23000,3600,69,En cours
+SE2026112,Dakar Centre,Standard,Orange Money,1.6,11000,900,24,Livrée
+SE2026113,Guédiawaye,Express,Orange Money,2.2,26000,1900,,Livrée
+SE2026114,Parcelles Assainies,Standard,Orange Money,10.4,11000,1900,44,En cours
+SE2026115,Parcelles Assainies,Standard,Espèces,17.9,26500,2800,82,Livrée
+SE2026116,Dakar Centre,Standard,Espèces,18.9,29500,2900,99,Livrée
+SE2026117,Guédiawaye,Express,Espèces,3.5,39000,2000,23,Livrée
+SE2026118,Pikine,Standard,Espèces,3.2,13000,1100,30,Livrée
+SE2026015,Rufisque,Standard,Wave,14.4,31000,2400,61,Livrée
+SE2026083,Guédiawaye,Express,Wave,2.7,13500,1900,20,Livrée
